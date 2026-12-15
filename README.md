@@ -1,7 +1,7 @@
 <div align="center">
 
 # 🤖 WeChat Friend Auto RPA
-## PC微信好友添加自动化 · RPA练习项目
+## PC微信好友添加自动化 · RPA项目
 
 
 
